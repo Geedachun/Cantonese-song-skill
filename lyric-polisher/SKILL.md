@@ -26,6 +26,7 @@ Once the user has agreed on a line, it is final. The user chose it to fit their 
 - Never change, "correct" or cross out an agreed line on your own, even when showing all lines together or when you remember a different version.
 - If the user's version differs from what you remember, use the user's version.
 - Only suggest a change to an agreed line if the user asks, or if there is a clear grammar error. Then ask first, and keep the original unless the user says yes.
+- When a word does need changing, never swap in just any word. Choose the replacement by meaning: it must keep what the user wants to say, and still fit the melody, strong and light notes, rhyme and note count.
 
 ## How to work
 
